@@ -1,0 +1,19 @@
+# 1. Bỏ qua môi trường ảo (Thư mục PTW bên trong)
+PTW/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# 2. Bỏ qua thư viện Node.js
+node_modules/
+
+# 3. Bỏ qua các thư mục rác/log/kết quả
+__pycache__/
+logs/
+exports/
+checkpoints_lbfgs/
+temp_output.png
+
+# 4. Các file dữ liệu lớn (nếu không cần thiết)
+# no_specimen.mph (nếu file này nặng, bạn có thể cân nhắc bỏ qua)

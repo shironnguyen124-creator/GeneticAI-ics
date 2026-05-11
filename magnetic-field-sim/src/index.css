@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@700;900&family=Audiowide&family=Exo+2:wght@700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  color: white;
+  font-family: sans-serif;
+}
+
+.title {
+  font-family: 'Audiowide', sans-serif;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+
+  /* Gradient chữ */
+  background: linear-gradient(
+    110deg,
+    #4a4a55 0%,
+    #4a4a55 20%,
+    #e8e8f0 40%,
+    #ffffff 50%,
+    #e8e8f0 60%,
+    #4a4a55 80%,
+    #4a4a55 100%
+  );
+  background-size: 400% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  animation: gradientShift 6s linear infinite;
+
+}
+
+/* Màu gradient chạy liên tục */
+@keyframes gradientShift {
+  0%   { background-position: 100% 0; }
+  100% { background-position: -20% 0; }
+}
+
+@keyframes borderGradient {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Ẩn mũi tên mặc định của input number */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type="number"] {
+  appearance: textfield;       /* ✅ chuẩn W3C — hoạt động trên mọi trình duyệt */
+}
+
+@keyframes modalSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);  /* bắt đầu từ dưới */
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);  /* kết thúc ở giữa */
+  }
+}
